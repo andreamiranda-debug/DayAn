@@ -1,0 +1,515 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: sans-serif;
+    background-color:rgb(206, 232, 206)
+}
+
+@media screen and (min-width: 1200px){
+h1{
+        font-size: 2rem;
+}
+    
+h2{
+    font-size: 1.5rem;
+    margin-bottom: .8125rem;
+}
+
+p{
+    font-size: 1rem;
+    margin-bottom: 1rem;
+    line-height: 1.5rem;
+}
+
+header{
+    background-image:url(Imagenes/Logo1.png);
+    text-align:center;
+    background-repeat: no-repeat;
+    padding: 3rem;
+    margin: 1rem;
+    background-position:initial
+}
+
+ul{
+    line-height: 2rem;
+}
+
+.contenedor{
+    max-width: 1400px;
+    margin: auto;
+}
+
+
+
+#nota_principal h2{
+    text-align:center;
+    border-bottom: .2rem solid black;
+    padding: 0.2rem;
+    margin-top: 1rem;
+}
+
+figure{
+    text-align: center;
+}
+
+ img{
+    max-width: 100%;
+    height: auto;
+}
+
+#parrafos{
+  text-align: center;
+}
+
+#pastillas .contenedor{
+    display: flex;
+    gap: 1.5rem;
+    background-color:whitesmoke;
+}
+
+.pastilla{
+border: 1px solid black;
+padding: 1.25rem;
+margin: 2rem;
+text-align: center;
+}
+
+#Receta .contenedor{
+    background-color:antiquewhite;
+}
+
+#Receta .Risotto{
+    text-align: center;
+}
+
+#Receta h2{
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    padding: 1rem;
+}
+
+#parrafo_risotto{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 1.5rem;
+}
+
+#Receta figure{
+    text-align:center;
+    line-height: 0;
+    padding: 0.5em
+}
+
+#Receta img{
+    max-width: 100%;
+    height: auto;
+}
+
+.Ingredientes{
+text-align: center;
+li{list-style-position: inside;}
+}
+
+.Preparación{
+    text-align: center;
+    padding: 1rem;
+}
+
+#prepa{
+    padding: 1rem;
+}
+
+#parrafos_prepa{
+    text-align: center;
+    padding-left: 4rem;
+    padding-right: 4rem;
+}
+
+footer {
+    color: #000000;
+    text-align: center;
+    padding: 1.875rem 0.9375rem; /* 30px 15px */
+    margin-top: 2.5rem; /* 40px */
+  }
+  
+  .Alumnas {
+    display: flex;
+    justify-content: center;
+    gap: 3.125rem; /* 50px */
+  }
+  
+  .item img {
+    text-align: center;
+    max-width: 7.5rem; 
+    border-radius: 50%;
+  }
+  
+  .name {
+    margin-bottom: 0.625rem; 
+  }
+  
+  .footer {
+    text-align: center;
+    margin-top: 1.25rem; 
+  }
+  
+  .contenedor-footer {
+    display: flex;
+    justify-content: center;
+    gap: 0.9375rem; 
+    margin-top: 0.9375rem; 
+  }
+  
+  .contenedor-footer a img {
+    width: 2.5rem; 
+    height: 2.5rem; 
+    display: inline-block;
+    background: #fff;
+    border-radius: 50%;
+  }
+}
+
+@media screen and (min-width:768px)and (max-width:1199px){
+    h1{
+        font-size: 2rem;
+}
+    
+h2{
+    font-size: 1.5rem;
+    margin-bottom: .8125rem;
+}
+
+p{
+    font-size: 1rem;
+    margin-bottom: 1rem;
+    line-height: 1.5rem;
+}
+
+header{
+    background-image:url(Imagenes/Logo1.png);
+    text-align:center;
+    background-repeat: no-repeat;
+    padding: 3rem;
+    margin: 1rem;
+    background-position:initial
+}
+
+ul{
+    line-height: 2rem;
+}
+
+.contenedor{
+    width: clamp(768px, 90%, 990px);
+    margin: auto;
+}
+
+
+
+#nota_principal h2{
+    text-align:center;
+    border-bottom: .2rem solid black;
+    padding: 0.2rem;
+    margin-top: 1rem;
+}
+
+figure{
+    text-align: center;
+}
+
+ img{
+    max-width: 100%;
+    height: auto;
+}
+
+#parrafos{
+  text-align: center;
+}
+
+#pastillas .contenedor{
+    display: flex;
+    gap: 1.5rem;
+    background-color:whitesmoke;
+    text-align: center;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+}
+
+.pastilla{
+border: 1px solid black;
+padding: 1.25rem;
+margin: 2rem;
+text-align: center;
+width: calc((100% - 1.5rem)/2);
+max-width: 300px;
+}
+
+#Receta .contenedor{
+    background-color:antiquewhite;
+}
+
+#Receta .Risotto{
+    text-align: center;
+}
+
+#Receta h2{
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    padding: 1rem;
+}
+
+#parrafo_risotto{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 1.5rem;
+}
+
+#Receta figure{
+    text-align:center;
+    line-height: 0;
+    padding: 0.5em
+}
+
+#Receta img{
+    max-width: 100%;
+    height: auto;
+}
+
+.Ingredientes{
+text-align: center;
+li{list-style-position: inside;}
+}
+
+.Preparación{
+    text-align: center;
+    padding: 1rem;
+}
+
+#prepa{
+    padding: 1rem;
+}
+
+#parrafos_prepa{
+    text-align: center;
+    padding-left: 4rem;
+    padding-right: 4rem;
+}
+
+footer {
+    color: #000000;
+    text-align: center;
+    padding: 1.875rem 0.9375rem; /* 30px 15px */
+    margin-top: 2.5rem; /* 40px */
+  }
+  
+  .Alumnas {
+    display: flex;
+    justify-content: center;
+    gap: 3.125rem; /* 50px */
+  }
+  
+  .item img {
+    text-align: center;
+    max-width: 7.5rem; 
+    border-radius: 50%;
+  }
+  
+  .name {
+    margin-bottom: 0.625rem; 
+  }
+  
+  .footer {
+    text-align: center;
+    margin-top: 1.25rem; 
+  }
+  
+  .contenedor-footer {
+    display: flex;
+    justify-content: center;
+    gap: 0.9375rem; 
+    margin-top: 0.9375rem; 
+  }
+  
+  .contenedor-footer a img {
+    width: 2.5rem; 
+    height: 2.5rem; 
+    display: inline-block;
+    background: #fff;
+    border-radius: 50%;
+    
+}
+}
+
+@media screen and (max-width:767px){
+    h1{
+        font-size: 2rem;
+        margin-left: 100px;
+        text-align: center;
+}
+    
+h2{
+    font-size: 1.5rem;
+    margin-bottom: .8125rem;
+}
+
+p{
+    font-size: 1rem;
+    margin-bottom: 1rem;
+    line-height: 1.5rem;
+}
+
+
+header{
+    background-image:url(Imagenes/Logo1.png);
+    text-align:center;
+    background-repeat: no-repeat;
+    padding: 3rem;
+    margin: 1rem;
+    background-position:initial;
+
+
+}
+
+
+ul{
+    line-height: 2rem;
+}
+
+.contenedor{
+    width: 100%;
+    margin: auto;
+}
+
+
+
+#nota_principal h2{
+    text-align:center;
+    border-bottom: .2rem solid black;
+    padding: 0.2rem;
+    margin-top: 1rem;
+}
+
+figure{
+    text-align: center;
+}
+
+ img{
+    max-width: 100%;
+    height: auto;
+}
+
+#parrafos{
+  text-align: center;
+}
+    #pastillas .contenedor{
+        display: flex;
+        gap: 1.5rem;
+        background-color:whitesmoke;
+        text-align: center;
+       flex-direction: column;
+       align-items: center;
+    }
+    
+    .pastilla{
+    border: 1px solid black;
+    padding: 1.25rem;
+    margin: 2rem;
+    }
+    
+    #Receta .contenedor{
+        background-color:antiquewhite;
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    #Receta .Risotto{
+        text-align: center;
+    }
+    
+    #Receta h2{
+
+        font-family:Georgia, 'Times New Roman', Times, serif;
+        padding: 1rem;
+        text-align: center;
+    }
+    
+    #parrafo_risotto{
+        font-family: Georgia, 'Times New Roman', Times, serif;
+        font-size: 1.5rem;
+        text-align: center;
+    }
+    
+    #Receta figure{
+        text-align:center;
+        line-height: 0;
+        padding: 0.5em
+    }
+    
+    #Receta img{
+        max-width: 100%;
+        height: auto;
+    }
+    
+    .Ingredientes{
+    text-align: center;
+    li{list-style-position: inside;}
+    }
+    
+    .Preparación{
+        text-align: center;
+        padding: 1rem;
+    }
+    
+    #prepa{
+        padding: 1rem;
+        text-align: center;
+    }
+    
+    #parrafos_prepa{
+        text-align: center;
+        padding-left: 4rem;
+        padding-right: 4rem;
+    }
+    
+    footer {
+        color: #000000;
+        text-align: center;
+        padding: 1.875rem 0.9375rem; /* 30px 15px */
+        margin-top: 2.5rem; /* 40px */
+      }
+      
+      .Alumnas {
+        display: flex;
+        justify-content: center;
+        gap: 3.125rem; /* 50px */
+      }
+      
+      .item img {
+        text-align: center;
+        max-width: 7.5rem; 
+        border-radius: 50%;
+      }
+      
+      .name {
+        margin-bottom: 0.625rem; 
+      }
+      
+      .footer {
+        text-align: center;
+        margin-top: 1.25rem; 
+      }
+      
+      .contenedor-footer {
+        display: flex;
+        justify-content: center;
+        gap: 0.9375rem; 
+        margin-top: 0.9375rem; 
+      }
+      
+      .contenedor-footer a img {
+        width: 2.5rem; 
+        height: 2.5rem; 
+        display: inline-block;
+        background: #fff;
+        border-radius: 50%;
+        
+    }
+}
